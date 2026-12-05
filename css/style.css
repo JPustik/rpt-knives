@@ -185,7 +185,6 @@ ul, ol { padding: 0; list-style: none; }
 .knives .sec-head { margin-bottom: clamp(36px, 5vw, 72px); }
 .stack { display: grid; gap: 28px; padding-bottom: 6vh; }
 .card-xl { position: sticky; top: calc(var(--hh) + 20px + var(--i) * 22px); display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); background: linear-gradient(160deg, #1a1f26, #12151a); border: 1px solid rgba(255, 255, 255, .1); border-radius: 34px; overflow: hidden; min-height: 480px; box-shadow: 0 -24px 70px rgba(0, 0, 0, .55); }
-.card-xl:nth-child(even) { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); }
 .card-xl:nth-child(even) .card-xl__media { order: 2; }
 .card-xl__media { position: relative; background: var(--c, #ccc); overflow: hidden; min-height: 280px; }
 .card-xl__media img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; transition: transform 1.2s var(--ease); }
